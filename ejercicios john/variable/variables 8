@@ -1,0 +1,6 @@
+kl = float(input("Kilometros: "))
+litros = float(input("Litros: "))
+
+rendimiento = kl / litros
+
+print("Rendimiento del vehiculo:", rendimiento, "km/L")

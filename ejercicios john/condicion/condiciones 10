@@ -1,0 +1,8 @@
+usuario = input("Inserte su usuario: ")
+contraseña = input("Inserte su contraseña: ")
+
+if usuario == "John" and contraseña == "377224116":
+    print("Acceso concedido")
+
+else:
+    print("Acceso denegado")

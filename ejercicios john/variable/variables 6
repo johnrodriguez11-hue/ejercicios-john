@@ -1,0 +1,10 @@
+seg = int(input("Segundos: "))
+
+horas = seg // 3600
+minutos = (seg % 3600) // 60
+restantes = seg % 60
+
+print(seg, "segundos equivalen a:")
+print(horas, "hora(s)")
+print(minutos, "minuto(s)")
+print(restantes, "segundo(s)")

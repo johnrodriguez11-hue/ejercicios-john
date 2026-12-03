@@ -1,0 +1,19 @@
+cantidad = int(input("Cantidad: "))
+
+pos = 0
+neg = 0
+ceros = 0
+
+for i in range(cantidad):
+    numero = int(input("Numero: "))
+
+    if numero > 0:
+        pos = pos + 1
+    elif numero < 0:
+        neg = neg + 1
+    else:
+        ceros = ceros + 1
+
+print("Positivos:", pos)
+print("Negativos:", neg)
+print("Ceros:", ceros)
